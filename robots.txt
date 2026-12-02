@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://joostarg.github.io/sitemap.xml
