@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="데이터와 AI로 주거 브랜드의 경험을 설계하는 브랜드/퍼포먼스 마케터 윤주성의 개인 웹사이트">
+<meta name="description" content="데이터와 AI로 주거 브랜드의 경험을 설계하는 디지털 마케터 윤주성의 개인 웹사이트">
 <meta name="author" content="윤주성">
-<meta name="keywords" content="윤주성, 브랜드 마케터, 퍼포먼스 마케터, 포트폴리오, 부동산 마케팅, GA4, AI 마케팅">
+<meta name="keywords" content="윤주성, 디지털 마케터, 디지털 마케팅, 포트폴리오, 부동산 마케팅, GA4, AI 마케팅">
 <link rel="canonical" href="https://joostarg.github.io/">
-<meta property="og:type" content="website"><meta property="og:title" content="윤주성 — 나만의 북극성"><meta property="og:description" content="데이터와 AI로 주거 브랜드의 경험을 설계하는 브랜드/퍼포먼스 마케터 윤주성의 개인 웹사이트"><meta property="og:url" content="https://joostarg.github.io/"><meta property="og:image" content="https://joostarg.github.io/img/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"윤주성","alternateName":"Yun Joo Seong","jobTitle":"브랜드/퍼포먼스 마케터","url":"https://joostarg.github.io/"}</script>
+<meta property="og:type" content="website"><meta property="og:title" content="Joostar · 윤주성"><meta property="og:description" content="데이터와 AI로 주거 브랜드의 경험을 설계하는 디지털 마케터 윤주성의 개인 웹사이트"><meta property="og:url" content="https://joostarg.github.io/"><meta property="og:image" content="https://joostarg.github.io/img/og.png?v=3"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"윤주성","alternateName":"Yun Joo Seong","jobTitle":"디지털 마케터","url":"https://joostarg.github.io/"}</script>
 <title>Joostar</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&family=Noto+Serif+KR:wght@400;600&display=swap">
@@ -37,6 +37,7 @@ body.showcur #dot,body.showcur #ring{opacity:1}
 .top b{color:var(--ink);letter-spacing:.2em;font-weight:700}
 .top nav{display:flex;gap:26px}
 .top nav a:hover{color:var(--ink)}
+.top nav a.pf{color:var(--ink);font-weight:700;border:1px solid rgba(243,240,230,.45);border-radius:99px;padding:4px 12px;margin:-5px 0}
 @media(max-width:640px){.top nav{display:none}}
 .hero{position:relative;height:100svh;min-height:560px;overflow:hidden}
 #sky{position:absolute;inset:0;width:100%;height:100%}
@@ -91,24 +92,31 @@ h2{font-size:clamp(32px,4.4vw,56px);line-height:1.12;margin:0 0 18px;font-weight
 @media(max-width:760px){.rec{grid-template-columns:1fr}.photo{max-width:260px}}
 /* orbit */
 .orbit{position:relative}
-.orbit .pin{position:sticky;top:0;height:100svh;overflow:hidden;display:flex;flex-direction:column;justify-content:center}
+.orbit .pin{padding:110px 0 90px}
+.omarq{overflow:hidden;-webkit-mask:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent);mask:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent)}
+.omarq .track{width:max-content;animation:omq 70s linear infinite}
+.omarq:hover .track,.omarq:hover .ltrack{animation-play-state:paused}
+@keyframes omq{to{transform:translateX(calc(-50% - 14px))}}
+.ltrack{display:flex;gap:18px;width:max-content;animation:omq 40s linear infinite;padding:4px 0}
+.logo{flex:none;width:220px;height:96px;border-radius:18px;background:#f3f0e6;display:grid;place-items:center;padding:16px 22px;box-sizing:border-box}
+.logo img{display:block;max-width:100%;max-height:60px;width:auto;height:auto;object-fit:contain}
+.logo span{color:#0b0f1c;font-weight:800;font-size:17px;letter-spacing:-.01em;text-align:center}
+.logo small{display:block;color:#5b6478;font-weight:500;font-size:11.5px;margin-top:2px}
+@media (prefers-reduced-motion:reduce){.omarq .track,.ltrack{animation:none}.omarq{overflow-x:auto}}
 .orbit .head{padding:0 max(5vw,18px);max-width:1280px;margin:0 auto 30px;width:100%}
 .track{display:flex;gap:28px;padding:0 max(5vw,18px);will-change:transform}
 .card{flex:none;width:min(430px,78vw);border-radius:24px;overflow:hidden;background:var(--card);border:1px solid var(--line);position:relative;transition:transform .25s ease,border-color .3s}
-.card:hover{border-color:rgba(143,180,255,.5)}
 .card .im{aspect-ratio:16/10;overflow:hidden;background:#111}
 .card .im img{width:100%;height:100%;object-fit:cover;object-position:top center;transform:scale(1.02);transition:transform .8s}
-.card:hover .im img{transform:scale(1.08)}
 .card .tx{padding:20px 24px 24px}
 .card small{color:var(--acc);letter-spacing:.12em;font-size:12px}
 .card h3{margin:6px 0 8px;font-size:20px;line-height:1.35}
 .card p{margin:0;color:var(--sub);font-size:14.5px}
 .card .k{margin-top:12px;font-weight:900;font-size:22px}
 .card .glare{position:absolute;inset:0;pointer-events:none;background:radial-gradient(circle at var(--gx,50%) var(--gy,50%),rgba(255,255,255,.13),transparent 45%);opacity:0;transition:opacity .3s}
-.card:hover .glare{opacity:1}
 .prog{height:1px;background:var(--line);margin:30px max(5vw,18px) 0;position:relative}
 .prog i{position:absolute;left:0;top:0;bottom:0;background:var(--acc);width:0}
-@media(max-width:760px){.orbit{height:auto!important}.orbit .pin{position:relative;height:auto;padding:90px 0}.track{overflow-x:auto;scroll-snap-type:x mandatory;transform:none!important;padding-bottom:10px}.card{scroll-snap-align:start}.prog{display:none}}
+@media(max-width:760px){.orbit .pin{padding:90px 0 60px}.logo{width:160px;height:80px}}
 .track{align-items:stretch}
 .card.rc .rtop{aspect-ratio:auto;height:calc(min(430px,78vw)*.625);box-sizing:border-box;display:flex;align-items:center;gap:22px;padding:22px 24px;background:linear-gradient(135deg,#121a2e,#0b0f1c)}
 .card.rc .pf{height:100%;width:auto;aspect-ratio:3/4;border-radius:14px;overflow:hidden;background:#fff;flex:none;box-shadow:0 0 0 1px var(--line),0 0 30px rgba(143,180,255,.18)}
@@ -124,7 +132,7 @@ h2{font-size:clamp(32px,4.4vw,56px);line-height:1.12;margin:0 0 18px;font-weight
 /* AI previews */
 .aig{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:18px;margin-top:56px}
 .ac{grid-column:span 2;background:var(--card);border:1px solid var(--line);border-radius:22px;overflow:hidden;display:flex;flex-direction:column;transition:border-color .3s,transform .4s}
-.ac:hover{border-color:rgba(143,180,255,.5);transform:translateY(-4px)}
+
 .ac.w3{grid-column:span 3}
 .pv{aspect-ratio:16/10;background:#0a0d14;position:relative;overflow:hidden}
 .pv img{width:100%;height:100%;object-fit:cover;object-position:top left}
@@ -172,13 +180,13 @@ footer{padding:26px;text-align:center;color:var(--dim);font-size:12px;letter-spa
 <body>
 <div id="dot"></div><div id="ring"></div>
 <canvas id="fx" aria-hidden="true"></canvas>
-<div class="top"><b>YUN JOO SEONG</b><nav><a href="#star">다섯 별</a><a href="#orbit">궤적</a><a href="#ai">AI</a><a href="#contact">연락</a></nav></div>
+<div class="top"><b>YUN JOO SEONG</b><nav><a href="#star">다섯 별</a><a href="#orbit">궤적</a><a href="#ai">AI</a><a href="#contact">연락</a><a class="pf" href="files/YunJooSeong_Portfolio_Trustay.pdf" download="윤주성_포트폴리오_트러스테이_브랜드마케터.pdf">PORTFOLIO ↓</a></nav></div>
 
 <section class="hero" id="hero" aria-label="윤주성">
   <div class="gloss" id="gloss" aria-hidden="true"></div>
   <canvas id="sky" aria-hidden="true"></canvas>
   <h1 style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">윤주성</h1>
-  <div class="cap"><p class="serif">데이터와 AI로 주거 브랜드의 경험을 설계하는 마케터</p><small>이름의 마지막 글자 성 — 星 별 성 · 成 이룰 성 &nbsp;|&nbsp; BRAND · PERFORMANCE MARKETER</small></div>
+  <div class="cap"><p class="serif">데이터와 AI로 주거 브랜드의 경험을 설계하는 마케터</p><small>이름의 마지막 글자 성 — 星 별 성 · 成 이룰 성 &nbsp;|&nbsp; DIGITAL MARKETER</small></div>
   <div class="hint">SCROLL<i></i></div>
 </section>
 
@@ -202,29 +210,30 @@ footer{padding:26px;text-align:center;color:var(--dim);font-size:12px;letter-spa
 
 <section class="orbit" id="orbit">
   <div class="pin">
-    <div class="head rv"><div class="kick">ORBIT</div><h2>지나온 궤적</h2><p class="lede">지나온 길과 그 위에서 만든 성과입니다. 현장명은 지역 + 알파벳으로 표기했습니다.</p></div>
-    <div class="track" id="track"></div>
-    <div class="prog"><i id="progBar"></i></div>
+    <div class="head rv"><div class="kick">ORBIT</div><h2>지나온 궤적</h2><p class="lede">지나온 길과 그 위에서 만든 성과입니다. 현장명은 지역 + 알파벳으로 표기했습니다. 마우스를 올리면 멈춥니다.</p></div>
+    <div class="omarq"><div class="track" id="track"></div></div>
+    <div class="head rv" style="margin-top:70px"><div class="kick">CLIENTS</div><h2 style="font-size:clamp(24px,2.6vw,34px)">함께한 광고주</h2></div>
+    <div class="omarq logos"><div class="ltrack" id="logoTrack"></div></div>
   </div>
 </section>
 
 <section class="band" id="ai">
   <div class="rv"><div class="kick">AI NATIVE</div><h2>반복은 AI에게,<br>생각은 사람에게</h2><p class="lede">Claude와 Claude Code로 매일의 업무를 줄이고, 줄어든 시간을 기획과 분석에 씁니다. 이 웹사이트도 Claude와 함께 만들었습니다.</p></div>
   <div class="aig">
-    <article class="ac w3 rv" data-cur="보기"><div class="pv"><img src="img/board.jpg" alt="광고 집행 보드 화면" loading="lazy"><span class="tag">실제 화면 · 현장명 가림</span></div><div class="tx"><small>CLAUDE CODE</small><h3>광고 집행 보드</h3><p>현장별 집행 품목과 종료 D-day, 프로젝트 · 매체 · 서류를 한 화면에서 관리합니다.</p></div></article>
-    <article class="ac w3 rv" data-cur="보기"><div class="pv">
+    <article class="ac w3 rv"><div class="pv"><img src="img/board.jpg" alt="광고 집행 보드 화면" loading="lazy"><span class="tag">실제 화면 · 현장명 가림</span></div><div class="tx"><small>CLAUDE CODE</small><h3>광고 집행 보드</h3><p>현장별 집행 품목과 종료 D-day, 프로젝트 · 매체 · 서류를 한 화면에서 관리합니다.</p></div></article>
+    <article class="ac w3 rv"><div class="pv">
       <div class="mail-mock" aria-hidden="true">
         <div class="inbox"><div>매체사 견적서 회신<b style="background:#8fb4ff">견적</b></div><div>광고주 소재 수정 요청<b style="background:#f3c97a">광고주</b></div><div>11월 집행 결과 리포트<b style="background:#9fe0b8">리포트</b></div><div>세금계산서 발행 안내<b style="background:#d8b4ff">정산</b></div></div>
         <div class="arrow flow">→</div>
         <div class="folders"><div><i style="background:#8fb4ff"></i>로컬 / 견적</div><div><i style="background:#f3c97a"></i>Drive / 광고주</div><div><i style="background:#9fe0b8"></i>Drive / 리포트</div><div><i style="background:#d8b4ff"></i>로컬 / 정산</div></div>
       </div><span class="tag">흐름 예시</span></div>
       <div class="tx"><small>CLAUDE CODE</small><h3>메일 자동 분류</h3><p>업무 메일과 첨부 자료를 규칙대로 분류해 로컬 폴더와 Google Drive에 자동으로 정리합니다.</p></div></article>
-    <article class="ac rv" data-cur="보기"><div class="pv">
+    <article class="ac rv"><div class="pv">
       <div class="rep-mock" aria-hidden="true"><div class="raw"><i style="width:90%"></i><i style="width:70%"></i><i style="width:84%"></i><i style="width:60%"></i><i style="width:92%"></i><i style="width:75%"></i><i style="width:66%"></i><i style="width:88%"></i></div>
       <div class="sum"><b>주간 요약</b><span>현장별 핵심 수치</span><span>이번 주 이슈</span><span>다음 주 할 일</span></div></div><span class="tag">흐름 예시</span></div>
       <div class="tx"><small>CLAUDE</small><h3>주간보고서 요약</h3><p>여러 현장의 주간 데이터와 메모를 보고용 요약본으로 정리합니다.</p></div></article>
-    <article class="ac rv" data-cur="보기"><div class="pv"><img src="img/jongam.jpg" alt="종암 E현장 제안 문서" loading="lazy"><span class="tag">실제 문서 · 현장명 가림</span></div><div class="tx"><small>CLAUDE</small><h3>제안서 · 실행계획안</h3><p>현장 자료를 분석한 제안 문서, 오송 F현장 실행계획안을 Claude와 함께 작성했습니다.</p></div></article>
-    <article class="ac rv" data-cur="보기"><div class="pv"><div class="collage"><img src="img/demo.jpg" alt="매체 리서치 어시스턴트" loading="lazy"><img src="img/banner.jpg" alt="롤링배너 컨셉 시안" loading="lazy"><img src="img/budget.jpg" alt="가계부 앱" loading="lazy"></div></div><div class="tx"><small>ARTIFACTS</small><h3>직접 만든 도구</h3><p>매체 리서치 어시스턴트(프로토타입), 롤링배너 컨셉 시안, 가계부 앱까지 필요하면 직접 만듭니다.</p></div></article>
+    <article class="ac rv"><div class="pv"><img src="img/jongam.jpg" alt="종암 E현장 제안 문서" loading="lazy"><span class="tag">실제 문서 · 현장명 가림</span></div><div class="tx"><small>CLAUDE</small><h3>제안서 · 실행계획안</h3><p>현장 자료를 분석한 제안 문서, 오송 F현장 실행계획안을 Claude와 함께 작성했습니다.</p></div></article>
+    <article class="ac rv"><div class="pv"><div class="collage"><img src="img/demo.jpg" alt="매체 리서치 어시스턴트" loading="lazy"><img src="img/banner.jpg" alt="롤링배너 컨셉 시안" loading="lazy"><img src="img/budget.jpg" alt="가계부 앱" loading="lazy"></div></div><div class="tx"><small>ARTIFACTS</small><h3>직접 만든 도구</h3><p>매체 리서치 어시스턴트(프로토타입), 롤링배너 컨셉 시안, 가계부 앱까지 필요하면 직접 만듭니다.</p></div></article>
   </div>
 </section>
 
@@ -234,7 +243,7 @@ footer{padding:26px;text-align:center;color:var(--dim);font-size:12px;letter-spa
     <div class="kick">CONTACT</div>
     <h2 class="serif">같은 별을 보는 팀을<br>찾고 있습니다</h2>
     <a class="mail" href="mailto:joostarg@gmail.com" data-cur="메일">joostarg@gmail.com</a>
-    <div class="meta">윤주성 · 브랜드/퍼포먼스 마케터 · 010-9106-9531</div>
+    <div class="meta">윤주성 · 디지털 마케터 · 010-9106-9531</div>
   </div>
 </section>
 <footer>© 2026 YUN JOO SEONG · MADE WITH CLAUDE</footer>
@@ -253,7 +262,7 @@ const G=[["01 · GA4 · GTM · LOOKER","데이터로 성과 측정 · 최적화"
 ["05 · PHOTOSHOP · FIGMA · CAPCUT","콘텐츠 제작","광고 소재 7종 직접 제작, SNS 참여형 이벤트 집행"]];
 document.getElementById("goals").innerHTML=G.map((g,i)=>`<div class="goal rv" data-g="${i}"><small>${g[0]}</small><h3>${g[1]}</h3><p>${g[2]}</p></div>`).join("");
 
-const REC=`<article class="card rc"><div class="im rtop"><div class="pf"><img src="img/profile.jpg" alt="윤주성 프로필 사진"></div><div class="id"><small>RECORD</small><h3>윤주성</h3><p>브랜드 · 퍼포먼스<br>마케터</p></div></div>
+const REC=`<article class="card rc"><div class="im rtop"><div class="pf"><img src="img/profile.jpg" alt="윤주성 프로필 사진"></div><div class="id"><small>RECORD</small><h3>윤주성</h3><p>디지털<br>마케터</p></div></div>
 <div class="tx"><ol class="tl"><li><time>2025.09 — 현재</time><b>더피알커뮤니케이션 · 부동산 광고대행사</b></li><li><time>2025.04 — 2026.03</time><b>브랜드 팝업 · 행사 STAFF 6회</b></li><li><time>2025.01 — 04</time><b>도와세움 마케팅 코스 · 키뮤스튜디오</b></li><li><time>2018 — 2025</time><b>한국공학대학교 게임공학과 졸업</b></li></ol>
 <div class="chips"><span>GAIQ</span><span>검색광고마케터 1급</span><span>컴활 2급</span><span>워드 1급</span><span>한국사 2급</span></div></div></article>`;
 const W=[["풍무 A현장 · 분양 광고","예산은 줄고, 클릭률은 올랐다","광역 대신 사업지 반경으로 노출을 모아 유효 타겟 밀도를 높였습니다.","CTR 2.06배","img/board.jpg"],
@@ -264,7 +273,12 @@ const W=[["풍무 A현장 · 분양 광고","예산은 줄고, 클릭률은 올�
 ["키뮤스튜디오 · 채널 테스트","같은 소재, 4개 채널","노출은 카카오가 많았지만 구매 의도는 GDN이 압도적이었습니다.","CPC 284원","img/ch2.jpg"],
 ["키뮤스튜디오 · 상세페이지","첫 화면에서 이탈 줄이기","광고 소재와 같은 구성의 썸네일로 VWO 리디렉션 테스트를 했습니다.","2.7% → 4.5%","img/lp_b.jpg"],
 ["키뮤스튜디오 · 인스타그램","리타겟팅 모수 확보","초성퀴즈 이벤트로 연령대별 참여 효율을 비교했습니다.","45~54세 참여율 15%","img/insta.jpg"]];
-document.getElementById("track").innerHTML=REC+W.map(w=>`<article class="card" data-cur="보기"><div class="im"><img src="${w[4]}" alt="${w[1]}" loading="lazy"></div><div class="tx"><small>${w[0]}</small><h3>${w[1]}</h3><p>${w[2]}</p><div class="k">${w[3]}</div></div><div class="glare"></div></article>`).join("");
+const CARDS=REC+W.map(w=>`<article class="card"><div class="im"><img src="${w[4]}" alt="${w[1]}"></div><div class="tx"><small>${w[0]}</small><h3>${w[1]}</h3><p>${w[2]}</p><div class="k">${w[3]}</div></div></article>`).join("");
+document.getElementById("track").innerHTML=CARDS+CARDS.replace(/<article /g,'<article aria-hidden="true" ');
+/* clients (BI files provided by the user) */
+const CL=[["대우건설","daewoo.png"],["푸르지오","prugio.png"],["써밋","summit.png"],["현대엔지니어링","hec.png"],["DL건설","dl.png"],["호반건설","hoban.png"],["한양","hanyang.png"],["DMC미디어","dmcmedia.png"],["인크로스","incross.png"],["직방","zigbang.png"]];
+const LG=CL.map(([n,f])=>`<div class="logo"><img src="img/clients/${f}" alt="${n}"></div>`).join("");
+document.getElementById("logoTrack").innerHTML=LG+LG.replace(/class="logo"/g,'class="logo" aria-hidden="true"');
 
 /* cursor + sparkle trail */
 const dot=document.getElementById("dot"),ring=document.getElementById("ring");
@@ -360,20 +374,9 @@ function reset(){cons.classList.remove("drawn");line.style.transition="none";lin
 new IntersectionObserver(es=>{for(const e of es){if(e.intersectionRatio>=.6)draw();else if(!e.isIntersecting)reset()}},{threshold:[0,.6]}).observe(map);
 document.querySelectorAll('a[href="#star"]').forEach(a=>a.addEventListener("click",()=>{reset();setTimeout(draw,700)}));
 
-const orbit=document.getElementById("orbit"),track=document.getElementById("track"),bar=document.getElementById("progBar");
-let span=0;
-function layoutOrbit(){if(innerWidth<=760){orbit.style.height="";return}span=Math.max(0,track.scrollWidth-innerWidth);orbit.style.height=(innerHeight+span)+"px"}
-function onScroll(){
-  if(innerWidth>760){const o=orbit.getBoundingClientRect(),q=Math.min(1,Math.max(0,-o.top/(span||1)));track.style.transform=`translate3d(${-q*span}px,0,0)`;bar.style.width=(q*100)+"%"}
-}
-addEventListener("scroll",onScroll,{passive:true});
-addEventListener("load",()=>{layoutOrbit();onScroll()});layoutOrbit();onScroll();
-let rt;addEventListener("resize",()=>{clearTimeout(rt);rt=setTimeout(()=>{sizeFx();sky.size();buildText();sky2.size();layoutOrbit();onScroll()},150)});
+let rt;addEventListener("resize",()=>{clearTimeout(rt);rt=setTimeout(()=>{sizeFx();sky.size();buildText();sky2.size()},150)});
 
-if(fine&&!reduce)document.querySelectorAll(".card").forEach(c=>{
-  c.addEventListener("pointermove",e=>{const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;
-    c.style.transform=`perspective(900px) rotateY(${(x-.5)*10}deg) rotateX(${(.5-y)*8}deg)`;c.style.setProperty("--gx",x*100+"%");c.style.setProperty("--gy",y*100+"%")});
-  c.addEventListener("pointerleave",()=>c.style.transform="")});
+
 }
 </script>
 </body>
