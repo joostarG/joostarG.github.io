@@ -7,9 +7,9 @@
 <meta name="author" content="윤주성">
 <meta name="keywords" content="윤주성, 브랜드 마케터, 퍼포먼스 마케터, 포트폴리오, 부동산 마케팅, GA4, AI 마케팅">
 <link rel="canonical" href="https://joostarg.github.io/">
-<meta property="og:type" content="website"><meta property="og:title" content="윤주성 — 나만의 북극성"><meta property="og:description" content="데이터와 AI로 주거 브랜드의 경험을 설계하는 브랜드/퍼포먼스 마케터 윤주성의 개인 웹사이트"><meta property="og:url" content="https://joostarg.github.io/"><meta property="og:image" content="https://joostarg.github.io/img/profile.jpg">
+<meta property="og:type" content="website"><meta property="og:title" content="윤주성 — 나만의 북극성"><meta property="og:description" content="데이터와 AI로 주거 브랜드의 경험을 설계하는 브랜드/퍼포먼스 마케터 윤주성의 개인 웹사이트"><meta property="og:url" content="https://joostarg.github.io/"><meta property="og:image" content="https://joostarg.github.io/img/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"윤주성","alternateName":"Yun Joo Seong","jobTitle":"브랜드/퍼포먼스 마케터","url":"https://joostarg.github.io/"}</script>
-<title>Joostar</title>
+<title>윤주성 — 나만의 북극성</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&family=Noto+Serif+KR:wght@400;600&display=swap">
 <style>
@@ -30,6 +30,7 @@ img{display:block;max-width:100%}
 #dot{width:6px;height:6px;background:var(--ink);box-shadow:0 0 12px 3px rgba(143,180,255,.8)}
 #ring{width:38px;height:38px;border:1px solid rgba(243,240,230,.55);transition:width .3s,height .3s,background .3s,border-color .3s,opacity .3s;display:grid;place-items:center;font-size:11px;font-weight:700;color:var(--bg)}
 #ring.big{width:86px;height:86px;background:var(--ink);border-color:var(--ink)}
+#ring.link{width:50px;height:50px;background:rgba(143,180,255,.12);border-color:var(--acc)}
 body.showcur #dot,body.showcur #ring{opacity:1}
 #fx{position:fixed;inset:0;pointer-events:none;z-index:90}
 .top{position:fixed;inset:0 0 auto;display:flex;justify-content:space-between;align-items:center;padding:22px max(4vw,18px);z-index:40;font-size:13px;color:var(--sub);mix-blend-mode:difference}
@@ -108,16 +109,18 @@ h2{font-size:clamp(32px,4.4vw,56px);line-height:1.12;margin:0 0 18px;font-weight
 .prog{height:1px;background:var(--line);margin:30px max(5vw,18px) 0;position:relative}
 .prog i{position:absolute;left:0;top:0;bottom:0;background:var(--acc);width:0}
 @media(max-width:760px){.orbit{height:auto!important}.orbit .pin{position:relative;height:auto;padding:90px 0}.track{overflow-x:auto;scroll-snap-type:x mandatory;transform:none!important;padding-bottom:10px}.card{scroll-snap-align:start}.prog{display:none}}
-.card.rec{width:min(620px,86vw);display:grid;grid-template-columns:190px 1fr}
-.card.rec .ph{background:#111}.card.rec .ph img{width:100%;height:100%;object-fit:cover}
-.card.rec .tl{list-style:none;margin:12px 0 0;padding:0 0 0 16px;border-left:1px solid var(--line);display:grid;gap:10px}
-.card.rec .tl li{position:relative}
-.card.rec .tl li::before{content:"";position:absolute;left:-20px;top:6px;width:7px;height:7px;border-radius:50%;background:var(--ink);box-shadow:0 0 10px 2px rgba(143,180,255,.7)}
-.card.rec time{display:block;color:var(--acc);font-size:12px}
-.card.rec .tl b{font-size:14px;font-weight:700}
-.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
-.chips span{border:1px solid var(--line);border-radius:99px;padding:3px 10px;font-size:12px;color:var(--sub)}
-@media(max-width:600px){.card.rec{grid-template-columns:1fr}.card.rec .ph{height:200px}}
+.track{align-items:stretch}
+.card.rc .rtop{aspect-ratio:auto;height:calc(min(430px,78vw)*.625);box-sizing:border-box;display:flex;align-items:center;gap:22px;padding:22px 24px;background:linear-gradient(135deg,#121a2e,#0b0f1c)}
+.card.rc .pf{height:100%;width:auto;aspect-ratio:3/4;border-radius:14px;overflow:hidden;background:#fff;flex:none;box-shadow:0 0 0 1px var(--line),0 0 30px rgba(143,180,255,.18)}
+.card.rc .pf img{width:100%;height:100%;object-fit:contain;transform:none}
+.card.rc .id h3{font-size:26px;margin:6px 0 4px}
+.card.rc .id p{font-size:14px;line-height:1.5}
+.card.rc .tl{list-style:none;margin:0;padding:0;display:grid;gap:7px}
+.card.rc .tl li{display:grid;grid-template-columns:128px 1fr;gap:6px;align-items:baseline}
+.card.rc time{color:var(--acc);font-size:12px;white-space:nowrap}
+.card.rc .tl b{font-size:13.5px;font-weight:700}
+.chips{display:flex;flex-wrap:wrap;gap:5px;margin-top:12px}
+.chips span{border:1px solid var(--line);border-radius:99px;padding:2px 9px;font-size:11.5px;color:var(--sub)}
 /* AI previews */
 .aig{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:18px;margin-top:56px}
 .ac{grid-column:span 2;background:var(--card);border:1px solid var(--line);border-radius:22px;overflow:hidden;display:flex;flex-direction:column;transition:border-color .3s,transform .4s}
@@ -250,8 +253,8 @@ const G=[["01 · GA4 · GTM · LOOKER","데이터로 성과 측정 · 최적화"
 ["05 · PHOTOSHOP · FIGMA · CAPCUT","콘텐츠 제작","광고 소재 7종 직접 제작, SNS 참여형 이벤트 집행"]];
 document.getElementById("goals").innerHTML=G.map((g,i)=>`<div class="goal rv" data-g="${i}"><small>${g[0]}</small><h3>${g[1]}</h3><p>${g[2]}</p></div>`).join("");
 
-const REC=`<article class="card rec"><div class="ph"><img src="img/profile.jpg" alt="윤주성 프로필 사진"></div><div class="tx"><small>RECORD</small><h3>윤주성 · 브랜드/퍼포먼스 마케터</h3>
-<ol class="tl"><li><time>2025.09 — 현재</time><b>더피알커뮤니케이션 · 부동산 광고대행사</b></li><li><time>2025.04 — 2026.03</time><b>브랜드 팝업 · 행사 STAFF 6회</b></li><li><time>2025.01 — 2025.04</time><b>도와세움 마케팅 코스 · 키뮤스튜디오 프로젝트</b></li><li><time>2018.03 — 2025.02</time><b>한국공학대학교 게임공학과 졸업</b></li></ol>
+const REC=`<article class="card rc"><div class="im rtop"><div class="pf"><img src="img/profile.jpg" alt="윤주성 프로필 사진"></div><div class="id"><small>RECORD</small><h3>윤주성</h3><p>브랜드 · 퍼포먼스<br>마케터</p></div></div>
+<div class="tx"><ol class="tl"><li><time>2025.09 — 현재</time><b>더피알커뮤니케이션 · 부동산 광고대행사</b></li><li><time>2025.04 — 2026.03</time><b>브랜드 팝업 · 행사 STAFF 6회</b></li><li><time>2025.01 — 04</time><b>도와세움 마케팅 코스 · 키뮤스튜디오</b></li><li><time>2018 — 2025</time><b>한국공학대학교 게임공학과 졸업</b></li></ol>
 <div class="chips"><span>GAIQ</span><span>검색광고마케터 1급</span><span>컴활 2급</span><span>워드 1급</span><span>한국사 2급</span></div></div></article>`;
 const W=[["풍무 A현장 · 분양 광고","예산은 줄고, 클릭률은 올랐다","광역 대신 사업지 반경으로 노출을 모아 유효 타겟 밀도를 높였습니다.","CTR 2.06배","img/board.jpg"],
 ["대전 B현장 · 유튜브","데이터로 먼저 발견한 한계","지역 타겟 오류를 일일 모니터링으로 찾고 반경 타겟팅을 제안했습니다.","CPV −33.3%","img/chat.jpg"],
@@ -273,7 +276,7 @@ addEventListener("pointermove",e=>{mouse.x=e.clientX;mouse.y=e.clientY;
   if(e.pointerType==="mouse"&&fine){document.body.classList.add("showcur","cur");dot.style.left=e.clientX+"px";dot.style.top=e.clientY+"px";
     if(!reduce)for(let i=0;i<2;i++)sparks.push({x:e.clientX,y:e.clientY,vx:(Math.random()-.5)*.8,vy:(Math.random()-.5)*.8+.3,l:1,s:Math.random()*1.8+.6});}},{passive:true});
 document.addEventListener("pointerleave",()=>document.body.classList.remove("showcur"));
-document.addEventListener("pointerover",e=>{const t=e.target.closest("[data-cur],a,button");if(t){ring.classList.add("big");ring.textContent=t.dataset.cur||""}else{ring.classList.remove("big");ring.textContent=""}});
+document.addEventListener("pointerover",e=>{const t=e.target.closest("[data-cur],a,button");ring.classList.remove("big","link");ring.textContent="";if(t){if(t.dataset.cur){ring.classList.add("big");ring.textContent=t.dataset.cur}else ring.classList.add("link")}});
 (function cursorLoop(){rx+=(mouse.x-rx)*.16;ry+=(mouse.y-ry)*.16;ring.style.left=rx+"px";ring.style.top=ry+"px";
   fc.setTransform(DPR,0,0,DPR,0,0);fc.clearRect(0,0,innerWidth,innerHeight);
   for(let i=sparks.length-1;i>=0;i--){const p=sparks[i];p.x+=p.vx;p.y+=p.vy;p.l-=.022;if(p.l<=0){sparks.splice(i,1);continue}
@@ -318,8 +321,8 @@ function buildText(){
 /* 성 → 星(별) → 성 → 成(이루다) → 성 … */
 let glyph=null,step=0;const SEQ=[1,0,2,0],gloss=document.getElementById("gloss");
 function placeGloss(){if(!glyph)return;gloss.style.left=glyph.x+"px";gloss.style.top=glyph.y+"px";gloss.style.fontSize=Math.max(13,glyph.fs*.085)+"px"}
-function setMorph(m){morph=m;gloss.classList.remove("on");if(m){setTimeout(()=>{gloss.textContent=m===1?"별":"이루다";gloss.classList.add("on")},700)}}
-if(!reduce){setTimeout(()=>setMorph(1),2600);setInterval(()=>{if(heroOn){step=(step+1)%4;setMorph(SEQ[step])}},3300)}
+let gt;function setMorph(m){morph=m;clearTimeout(gt);gloss.classList.remove("on");if(m)gt=setTimeout(()=>{gloss.textContent=m===1?"별":"이루다";gloss.classList.add("on")},700)}
+if(!reduce)setTimeout(function tick(){if(heroOn){setMorph(SEQ[step]);step=(step+1)%4}setTimeout(tick,3300)},2600)
 let heroOn=true;
 new IntersectionObserver(es=>{heroOn=es[0].isIntersecting},{threshold:0}).observe(hero);
 function heroLoop(t){
