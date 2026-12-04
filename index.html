@@ -180,7 +180,7 @@ footer{padding:26px;text-align:center;color:var(--dim);font-size:12px;letter-spa
 <body>
 <div id="dot"></div><div id="ring"></div>
 <canvas id="fx" aria-hidden="true"></canvas>
-<div class="top"><b>YUN JOO SEONG</b><nav><a href="#star">다섯 별</a><a href="#orbit">궤적</a><a href="#ai">AI</a><a href="#contact">연락</a><a class="pf" href="#orbit">PORTFOLIO</a></nav></div>
+<div class="top"><b>YUN JOO SEONG</b><nav><a href="#star">다섯 별</a><a href="#orbit">궤적</a><a href="#ai">AI</a><a href="#contact">연락</a><a class="pf" href="files/YunJooSeong_Portfolio.pdf" download="윤주성_포트폴리오_디지털마케터.pdf">PORTFOLIO ↓</a></nav></div>
 
 <section class="hero" id="hero" aria-label="윤주성">
   <div class="gloss" id="gloss" aria-hidden="true"></div>
@@ -287,11 +287,11 @@ const fx=document.getElementById("fx"),fc=fx.getContext("2d"),sparks=[];
 function sizeFx(){fx.width=innerWidth*DPR;fx.height=innerHeight*DPR}
 sizeFx();
 addEventListener("pointermove",e=>{mouse.x=e.clientX;mouse.y=e.clientY;
-  if(e.pointerType==="mouse"&&fine){document.body.classList.add("showcur","cur");dot.style.left=e.clientX+"px";dot.style.top=e.clientY+"px";
+  if(e.pointerType==="mouse"&&fine){document.body.classList.add("showcur","cur");dot.style.left=ring.style.left=e.clientX+"px";dot.style.top=ring.style.top=e.clientY+"px";
     if(!reduce)for(let i=0;i<2;i++)sparks.push({x:e.clientX,y:e.clientY,vx:(Math.random()-.5)*.8,vy:(Math.random()-.5)*.8+.3,l:1,s:Math.random()*1.8+.6});}},{passive:true});
 document.addEventListener("pointerleave",()=>document.body.classList.remove("showcur"));
 document.addEventListener("pointerover",e=>{const t=e.target.closest("[data-cur],a,button");ring.classList.remove("big","link");ring.textContent="";if(t){if(t.dataset.cur){ring.classList.add("big");ring.textContent=t.dataset.cur}else ring.classList.add("link")}});
-(function cursorLoop(){rx+=(mouse.x-rx)*.16;ry+=(mouse.y-ry)*.16;ring.style.left=rx+"px";ring.style.top=ry+"px";
+(function cursorLoop(){
   fc.setTransform(DPR,0,0,DPR,0,0);fc.clearRect(0,0,innerWidth,innerHeight);
   for(let i=sparks.length-1;i>=0;i--){const p=sparks[i];p.x+=p.vx;p.y+=p.vy;p.l-=.022;if(p.l<=0){sparks.splice(i,1);continue}
     fc.globalAlpha=p.l;fc.fillStyle=i%3?"#f3f0e6":"#8fb4ff";fc.beginPath();fc.arc(p.x,p.y,p.s*p.l,0,7);fc.fill()}
