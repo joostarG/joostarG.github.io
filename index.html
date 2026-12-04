@@ -32,7 +32,7 @@ img{display:block;max-width:100%}
 #ring.big{width:86px;height:86px;background:var(--ink);border-color:var(--ink)}
 #ring.link{width:50px;height:50px;background:rgba(143,180,255,.12);border-color:var(--acc)}
 body.showcur #dot,body.showcur #ring{opacity:1}
-#fx{position:fixed;inset:0;pointer-events:none;z-index:90}
+#fx{position:fixed;inset:0;width:100vw;height:100vh;pointer-events:none;z-index:90}
 .top{position:fixed;inset:0 0 auto;display:flex;justify-content:space-between;align-items:center;padding:22px max(4vw,18px);z-index:40;font-size:13px;color:var(--sub);mix-blend-mode:difference}
 .top b{color:var(--ink);letter-spacing:.2em;font-weight:700}
 .top nav{display:flex;gap:26px}
@@ -41,7 +41,6 @@ body.showcur #dot,body.showcur #ring{opacity:1}
 .top nav a.pf{display:inline-block;transition:background .25s,color .25s,border-color .25s,transform .12s,box-shadow .25s}
 .top nav a.pf:hover,.top nav a.pf:focus-visible{background:var(--ink);color:var(--bg);border-color:var(--ink);box-shadow:0 0 18px rgba(143,180,255,.45)}
 .top nav a.pf:active{transform:scale(.94);box-shadow:0 0 6px rgba(143,180,255,.35)}
-.gloss.follow{position:fixed;transform:translate(16px,-50%);z-index:101}
 @media(max-width:640px){.top nav{display:none}}
 .hero{position:relative;height:100svh;min-height:560px;overflow:hidden}
 #sky{position:absolute;inset:0;width:100%;height:100%}
@@ -291,7 +290,7 @@ const fx=document.getElementById("fx"),fc=fx.getContext("2d"),sparks=[];
 function sizeFx(){fx.width=innerWidth*DPR;fx.height=innerHeight*DPR}
 sizeFx();
 addEventListener("pointermove",e=>{mouse.x=e.clientX;mouse.y=e.clientY;
-  if(e.pointerType==="mouse"&&fine){document.body.classList.add("showcur","cur");dot.style.left=ring.style.left=e.clientX+"px";dot.style.top=ring.style.top=e.clientY+"px";{const hr=hero.getBoundingClientRect(),inH=e.clientY>=hr.top&&e.clientY<=hr.bottom;gloss.classList.add("follow");gloss.style.left=e.clientX+"px";gloss.style.top=e.clientY+"px";gloss.style.fontSize="15px";gloss.style.visibility=inH?"visible":"hidden"}
+  if(e.pointerType==="mouse"&&fine){document.body.classList.add("showcur","cur");dot.style.left=ring.style.left=e.clientX+"px";dot.style.top=ring.style.top=e.clientY+"px";
     if(!reduce)for(let i=0;i<2;i++)sparks.push({x:e.clientX,y:e.clientY,vx:(Math.random()-.5)*.8,vy:(Math.random()-.5)*.8+.3,l:1,s:Math.random()*1.8+.6});}},{passive:true});
 document.addEventListener("pointerleave",()=>document.body.classList.remove("showcur"));
 document.addEventListener("pointerover",e=>{const t=e.target.closest("[data-cur],a,button");ring.classList.remove("big","link");ring.textContent="";if(t){if(t.dataset.cur){ring.classList.add("big");ring.textContent=t.dataset.cur}else ring.classList.add("link")}});
@@ -338,7 +337,7 @@ function buildText(){
 }
 /* 성 → 星(별) → 성 → 成(이루다) → 성 … */
 let glyph=null,step=0;const SEQ=[1,0,2,0],gloss=document.getElementById("gloss");
-function placeGloss(){if(!glyph||gloss.classList.contains("follow"))return;gloss.style.left=glyph.x+"px";gloss.style.top=glyph.y+"px";gloss.style.fontSize=Math.max(13,glyph.fs*.085)+"px"}
+function placeGloss(){if(!glyph)return;gloss.style.left=glyph.x+"px";gloss.style.top=glyph.y+"px";gloss.style.fontSize=Math.max(13,glyph.fs*.085)+"px"}
 let gt;function setMorph(m){morph=m;clearTimeout(gt);gloss.classList.remove("on");if(m)gt=setTimeout(()=>{gloss.textContent=m===1?"별":"이루다";gloss.classList.add("on")},700)}
 if(!reduce)setTimeout(function tick(){if(heroOn){setMorph(SEQ[step]);step=(step+1)%4}setTimeout(tick,3300)},2600)
 let heroOn=true;
